@@ -1,6 +1,6 @@
 module usequencer(
     input logic clk, input logic clr, input logic rst, input logic [3:0] opcode, output logic [7:0] debug_mapp_addr, output logic [3:0] uop);
-    
+    //enable not present for simulation
 parameter rom_width = 30;
   
 wire [7:0] temp;
